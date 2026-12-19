@@ -1,0 +1,13 @@
+return {
+    Rewards = {
+        duel = {
+            kill = { xp = { min = 10, max = 30 } },
+            win = { xp = { min = 100, max = 150 } },
+        },
+    },
+
+    Duel = {
+        rounds = 3,
+        roundDuration = 120,
+    },
+}
